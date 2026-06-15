@@ -1,0 +1,14 @@
+print "Expressions";
+let a = 7;
+let b = 5;
+let result = a*b;
+if result == 35 then
+	print "a*b ==35";
+endif
+
+if a > 0 then
+	if b > 0 then
+		print "a and b are positive";
+	endif 
+endif
+

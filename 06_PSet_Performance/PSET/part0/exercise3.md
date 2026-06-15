@@ -1,0 +1,9 @@
+1. What is your main takeaway from the Mike Acton talk?
+
+My main takeaway from this talk is that the purpose of all programs is to transform data, and that software is not a platform, the hardware is the actual platform. Also, it is very important to look into things like having extremely low information density.
+
+2. Do a little research on Object-Oriented languages like C++. What features make Object-Oriented Programming in C++ inherently slower than just programming with functions in C? Do you think this makes object-oriented programming bad? State your thoughts on the features and when you think you should trade-off performance for otherwise using an Object-Oriented Feature that may make performance slower.
+
+One feature in C++ that can be inherently slower than in C is virtual functions (which are used when different objects want to call the same function and each object executes its own implementation). Virtual function calls need an extra vtable lookup to determine which function implementation to execute at runtime, but in C, function calls are more direct and can be easily optimized by the compiler (like more aggresive inlining).
+
+On its own this is probably isn't going to make object-oriented programming bad, but I think it is a tradeoff on being able to make more abstract and readable code and having better performance. It encourages programmers to write code to model the world that Mike Acton warns us against, and it could be bad for things were performance matters: like with videogames or with high-frequency trading. However, if you are writing some business intelligence software with less technical coders, then some of the OOP features that make code more intuitive would probably make more sense than the performance.

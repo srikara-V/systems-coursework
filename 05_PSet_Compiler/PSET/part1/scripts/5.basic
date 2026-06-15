@@ -1,0 +1,8 @@
+print "Nested if"; 
+if 3 > 2 then
+	if 2 > 1 then
+		print "3 > 2 and 2 > 1";
+	endif
+endif
+print "the end";
+                     

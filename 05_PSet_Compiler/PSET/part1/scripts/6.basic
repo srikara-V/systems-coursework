@@ -1,0 +1,8 @@
+print "while loop and let test";
+let a = 5;
+while a > 0 repeat
+	let a = a - 1;
+	print a;
+endwhile
+print "the end";
+                     

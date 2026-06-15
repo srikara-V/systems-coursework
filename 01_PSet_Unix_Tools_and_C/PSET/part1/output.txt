@@ -1,0 +1,467 @@
+ssv23@swan:~$ ls
+AY24-25-cs201-20250609.tar.gz  cpsc2020  cpsc2230  cpsc3230  cs223  last-user-file  snap  tutorial
+ssv23@swan:~$ mkdir example
+ssv23@swan:~$ ls
+AY24-25-cs201-20250609.tar.gz  cpsc2020  cpsc2230  cpsc3230  cs223  example  last-user-file  snap  tutorial
+ssv23@swan:~$ cd example
+ssv23@swan:~/example$ man ls > notes
+ssv23@swan:~/example$ ls
+notes
+ssv23@swan:~/example$ cat notes
+LS(1)                                               User Commands                                               LS(1)
+
+NAME
+       ls - list directory contents
+
+SYNOPSIS
+       ls [OPTION]... [FILE]...
+
+DESCRIPTION
+       List  information  about the FILEs (the current directory by default).  Sort entries alphabetically if none of
+       -cftuvSUX nor --sort is specified.
+
+       Mandatory arguments to long options are mandatory for short options too.
+
+       -a, --all
+              do not ignore entries starting with .
+
+       -A, --almost-all
+              do not list implied . and ..
+
+       --author
+              with -l, print the author of each file
+
+       -b, --escape
+              print C-style escapes for nongraphic characters
+
+       --block-size=SIZE
+              with -l, scale sizes by SIZE when printing them; e.g., '--block-size=M'; see SIZE format below
+
+       -B, --ignore-backups
+              do not list implied entries ending with ~
+
+       -c     with -lt: sort by, and show, ctime (time of last change of file  status  information);  with  -l:  show
+              ctime and sort by name; otherwise: sort by ctime, newest first
+
+       -C     list entries by columns
+
+       --color[=WHEN]
+              color the output WHEN; more info below
+
+       -d, --directory
+              list directories themselves, not their contents
+
+       -D, --dired
+              generate output designed for Emacs' dired mode
+
+       -f     list all entries in directory order
+
+       -F, --classify[=WHEN]
+              append indicator (one of */=>@|) to entries WHEN
+
+       --file-type
+              likewise, except do not append '*'
+
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l, single-column -1, verbose -l, vertical -C
+
+       --full-time
+              like -l --time-style=full-iso
+
+       -g     like -l, but do not list owner
+
+       --group-directories-first
+              group  directories before files; can be augmented with a --sort option, but any use of --sort=none (-U)
+              disables grouping
+
+       -G, --no-group
+              in a long listing, don't print group names
+
+       -h, --human-readable
+              with -l and -s, print sizes like 1K 234M 2G etc.
+
+       --si   likewise, but use powers of 1000 not 1024
+
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link that points to a directory
+
+       --hide=PATTERN
+              do not list implied entries matching shell PATTERN (overridden by -a or -A)
+
+       --hyperlink[=WHEN]
+              hyperlink file names WHEN
+
+       --indicator-style=WORD
+              append indicator with style WORD to entry names: none (default), slash (-p),  file-type  (--file-type),
+              classify (-F)
+
+       -i, --inode
+              print the index number of each file
+
+       -I, --ignore=PATTERN
+              do not list implied entries matching shell PATTERN
+
+       -k, --kibibytes
+              default to 1024-byte blocks for file system usage; used only with -s and per directory totals
+
+       -l     use a long listing format
+
+       -L, --dereference
+              when  showing  file  information for a symbolic link, show information for the file the link references
+              rather than for the link itself
+
+       -m     fill width with a comma separated list of entries
+
+       -n, --numeric-uid-gid
+              like -l, but list numeric user and group IDs
+
+       -N, --literal
+              print entry names without quoting
+
+       -o     like -l, but do not list group information
+
+       -p, --indicator-style=slash
+              append / indicator to directories
+
+       -q, --hide-control-chars
+              print ? instead of nongraphic characters
+
+       --show-control-chars
+              show nongraphic characters as-is (the default, unless program is 'ls' and output is a terminal)
+
+       -Q, --quote-name
+              enclose entry names in double quotes
+
+       --quoting-style=WORD
+              use quoting style WORD for entry names: literal, locale, shell, shell-always,  shell-escape,  shell-es‐
+              cape-always, c, escape (overrides QUOTING_STYLE environment variable)
+
+       -r, --reverse
+              reverse order while sorting
+
+       -R, --recursive
+              list subdirectories recursively
+
+       -s, --size
+              print the allocated size of each file, in blocks
+
+       -S     sort by file size, largest first
+
+       --sort=WORD
+              sort by WORD instead of name: none (-U), size (-S), time (-t), version (-v), extension (-X), width
+
+       --time=WORD
+              select  which  timestamp used to display or sort; access time (-u): atime, access, use; metadata change
+              time (-c): ctime, status; modified time (default): mtime, modification; birth time: birth, creation;
+
+              with -l, WORD determines which time to show; with --sort=time, sort by WORD (newest first)
+
+       --time-style=TIME_STYLE
+              time/date format with -l; see TIME_STYLE below
+
+       -t     sort by time, newest first; see --time
+
+       -T, --tabsize=COLS
+              assume tab stops at each COLS instead of 8
+
+       -u     with -lt: sort by, and show, access time; with -l: show access time and sort by name;  otherwise:  sort
+              by access time, newest first
+
+       -U     do not sort; list entries in directory order
+
+       -v     natural sort of (version) numbers within text
+
+       -w, --width=COLS
+              set output width to COLS.  0 means no limit
+
+       -x     list entries by lines instead of by columns
+
+       -X     sort alphabetically by entry extension
+
+       -Z, --context
+              print any security context of each file
+
+       --zero end each output line with NUL, not newline
+
+       -1     list one file per line
+
+       --help display this help and exit
+
+       --version
+              output version information and exit
+
+       The  SIZE  argument  is an integer and optional unit (example: 10K is 10*1024).  Units are K,M,G,T,P,E,Z,Y,R,Q
+       (powers of 1024) or KB,MB,... (powers of 1000).  Binary prefixes can be used, too: KiB=K, MiB=M, and so on.
+
+       The TIME_STYLE argument can be full-iso, long-iso, iso, locale, or +FORMAT.  FORMAT  is  interpreted  like  in
+       date(1).  If FORMAT is FORMAT1<newline>FORMAT2, then FORMAT1 applies to non-recent files and FORMAT2 to recent
+       files.  TIME_STYLE prefixed with 'posix-' takes effect only outside the POSIX locale.  Also the TIME_STYLE en‐
+       vironment variable sets the default style to use.
+
+       The WHEN argument defaults to 'always' and can also be 'auto' or 'never'.
+
+       Using  color to distinguish file types is disabled both by default and with --color=never.  With --color=auto,
+       ls emits color codes only when standard output is connected to a terminal.  The LS_COLORS environment variable
+       can change the settings.  Use the dircolors(1) command to set it.
+
+   Exit status:
+       0      if OK,
+
+       1      if minor problems (e.g., cannot access subdirectory),
+
+       2      if serious trouble (e.g., cannot access command-line argument).
+
+AUTHOR
+       Written by Richard M. Stallman and David MacKenzie.
+
+REPORTING BUGS
+       GNU coreutils online help: <https://www.gnu.org/software/coreutils/>
+       Report any translation bugs to <https://translationproject.org/team/>
+
+COPYRIGHT
+       Copyright  ©  2023  Free  Software  Foundation,  Inc.   License  GPLv3+:  GNU   GPL   version   3   or   later
+       <https://gnu.org/licenses/gpl.html>.
+       This  is  free software: you are free to change and redistribute it.  There is NO WARRANTY, to the extent per‐
+       mitted by law.
+
+SEE ALSO
+       dircolors(1)
+
+       Full documentation <https://www.gnu.org/software/coreutils/ls>
+       or available locally via: info '(coreutils) ls invocation'
+
+GNU coreutils 9.4                                     June 2025                                                 LS(1)
+ssv23@swan:~/example$ nl notes
+     1  LS(1)                                               User Commands                                               LS(1)
+
+     2  NAME
+     3         ls - list directory contents
+
+     4  SYNOPSIS
+     5         ls [OPTION]... [FILE]...
+
+     6  DESCRIPTION
+     7         List  information  about the FILEs (the current directory by default).  Sort entries alphabetically if none of
+     8         -cftuvSUX nor --sort is specified.
+
+     9         Mandatory arguments to long options are mandatory for short options too.
+
+    10         -a, --all
+    11                do not ignore entries starting with .
+
+    12         -A, --almost-all
+    13                do not list implied . and ..
+
+    14         --author
+    15                with -l, print the author of each file
+
+    16         -b, --escape
+    17                print C-style escapes for nongraphic characters
+
+    18         --block-size=SIZE
+    19                with -l, scale sizes by SIZE when printing them; e.g., '--block-size=M'; see SIZE format below
+
+    20         -B, --ignore-backups
+    21                do not list implied entries ending with ~
+
+    22         -c     with -lt: sort by, and show, ctime (time of last change of file  status  information);  with  -l:  show
+    23                ctime and sort by name; otherwise: sort by ctime, newest first
+
+    24         -C     list entries by columns
+
+    25         --color[=WHEN]
+    26                color the output WHEN; more info below
+
+    27         -d, --directory
+    28                list directories themselves, not their contents
+
+    29         -D, --dired
+    30                generate output designed for Emacs' dired mode
+
+    31         -f     list all entries in directory order
+
+    32         -F, --classify[=WHEN]
+    33                append indicator (one of */=>@|) to entries WHEN
+
+    34         --file-type
+    35                likewise, except do not append '*'
+
+    36         --format=WORD
+    37                across -x, commas -m, horizontal -x, long -l, single-column -1, verbose -l, vertical -C
+
+    38         --full-time
+    39                like -l --time-style=full-iso
+
+    40         -g     like -l, but do not list owner
+
+    41         --group-directories-first
+    42                group  directories before files; can be augmented with a --sort option, but any use of --sort=none (-U)
+    43                disables grouping
+
+    44         -G, --no-group
+    45                in a long listing, don't print group names
+
+    46         -h, --human-readable
+    47                with -l and -s, print sizes like 1K 234M 2G etc.
+
+    48         --si   likewise, but use powers of 1000 not 1024
+
+    49         -H, --dereference-command-line
+    50                follow symbolic links listed on the command line
+
+    51         --dereference-command-line-symlink-to-dir
+    52                follow each command line symbolic link that points to a directory
+
+    53         --hide=PATTERN
+    54                do not list implied entries matching shell PATTERN (overridden by -a or -A)
+
+    55         --hyperlink[=WHEN]
+    56                hyperlink file names WHEN
+
+    57         --indicator-style=WORD
+    58                append indicator with style WORD to entry names: none (default), slash (-p),  file-type  (--file-type),
+    59                classify (-F)
+
+    60         -i, --inode
+    61                print the index number of each file
+
+    62         -I, --ignore=PATTERN
+    63                do not list implied entries matching shell PATTERN
+
+    64         -k, --kibibytes
+    65                default to 1024-byte blocks for file system usage; used only with -s and per directory totals
+
+    66         -l     use a long listing format
+
+    67         -L, --dereference
+    68                when  showing  file  information for a symbolic link, show information for the file the link references
+    69                rather than for the link itself
+
+    70         -m     fill width with a comma separated list of entries
+
+    71         -n, --numeric-uid-gid
+    72                like -l, but list numeric user and group IDs
+
+    73         -N, --literal
+    74                print entry names without quoting
+
+    75         -o     like -l, but do not list group information
+
+    76         -p, --indicator-style=slash
+    77                append / indicator to directories
+
+    78         -q, --hide-control-chars
+    79                print ? instead of nongraphic characters
+
+    80         --show-control-chars
+    81                show nongraphic characters as-is (the default, unless program is 'ls' and output is a terminal)
+
+    82         -Q, --quote-name
+    83                enclose entry names in double quotes
+
+    84         --quoting-style=WORD
+    85                use quoting style WORD for entry names: literal, locale, shell, shell-always,  shell-escape,  shell-es‐
+    86                cape-always, c, escape (overrides QUOTING_STYLE environment variable)
+
+    87         -r, --reverse
+    88                reverse order while sorting
+
+    89         -R, --recursive
+    90                list subdirectories recursively
+
+    91         -s, --size
+    92                print the allocated size of each file, in blocks
+
+    93         -S     sort by file size, largest first
+
+    94         --sort=WORD
+    95                sort by WORD instead of name: none (-U), size (-S), time (-t), version (-v), extension (-X), width
+
+    96         --time=WORD
+    97                select  which  timestamp used to display or sort; access time (-u): atime, access, use; metadata change
+    98                time (-c): ctime, status; modified time (default): mtime, modification; birth time: birth, creation;
+
+    99                with -l, WORD determines which time to show; with --sort=time, sort by WORD (newest first)
+
+   100         --time-style=TIME_STYLE
+   101                time/date format with -l; see TIME_STYLE below
+
+   102         -t     sort by time, newest first; see --time
+
+   103         -T, --tabsize=COLS
+   104                assume tab stops at each COLS instead of 8
+
+   105         -u     with -lt: sort by, and show, access time; with -l: show access time and sort by name;  otherwise:  sort
+   106                by access time, newest first
+
+   107         -U     do not sort; list entries in directory order
+
+   108         -v     natural sort of (version) numbers within text
+
+   109         -w, --width=COLS
+   110                set output width to COLS.  0 means no limit
+
+   111         -x     list entries by lines instead of by columns
+
+   112         -X     sort alphabetically by entry extension
+
+   113         -Z, --context
+   114                print any security context of each file
+
+   115         --zero end each output line with NUL, not newline
+
+   116         -1     list one file per line
+
+   117         --help display this help and exit
+
+   118         --version
+   119                output version information and exit
+
+   120         The  SIZE  argument  is an integer and optional unit (example: 10K is 10*1024).  Units are K,M,G,T,P,E,Z,Y,R,Q
+   121         (powers of 1024) or KB,MB,... (powers of 1000).  Binary prefixes can be used, too: KiB=K, MiB=M, and so on.
+
+   122         The TIME_STYLE argument can be full-iso, long-iso, iso, locale, or +FORMAT.  FORMAT  is  interpreted  like  in
+   123         date(1).  If FORMAT is FORMAT1<newline>FORMAT2, then FORMAT1 applies to non-recent files and FORMAT2 to recent
+   124         files.  TIME_STYLE prefixed with 'posix-' takes effect only outside the POSIX locale.  Also the TIME_STYLE en‐
+   125         vironment variable sets the default style to use.
+
+   126         The WHEN argument defaults to 'always' and can also be 'auto' or 'never'.
+
+   127         Using  color to distinguish file types is disabled both by default and with --color=never.  With --color=auto,
+   128         ls emits color codes only when standard output is connected to a terminal.  The LS_COLORS environment variable
+   129         can change the settings.  Use the dircolors(1) command to set it.
+
+   130     Exit status:
+   131         0      if OK,
+
+   132         1      if minor problems (e.g., cannot access subdirectory),
+
+   133         2      if serious trouble (e.g., cannot access command-line argument).
+
+   134  AUTHOR
+   135         Written by Richard M. Stallman and David MacKenzie.
+
+   136  REPORTING BUGS
+   137         GNU coreutils online help: <https://www.gnu.org/software/coreutils/>
+   138         Report any translation bugs to <https://translationproject.org/team/>
+
+   139  COPYRIGHT
+   140         Copyright  ©  2023  Free  Software  Foundation,  Inc.   License  GPLv3+:  GNU   GPL   version   3   or   later
+   141         <https://gnu.org/licenses/gpl.html>.
+   142         This  is  free software: you are free to change and redistribute it.  There is NO WARRANTY, to the extent per‐
+   143         mitted by law.
+
+   144  SEE ALSO
+   145         dircolors(1)
+
+   146         Full documentation <https://www.gnu.org/software/coreutils/ls>
+   147         or available locally via: info '(coreutils) ls invocation'
+
+   148  GNU coreutils 9.4                                     June 2025                                                 LS(1)
+ssv23@swan:~/example$ rm notes
+ssv23@swan:~/example$ cd ..
+ssv23@swan:~$ rmdir example
+ssv23@swan:~$

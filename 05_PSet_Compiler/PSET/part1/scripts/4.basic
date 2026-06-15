@@ -1,0 +1,5 @@
+print "simple if-statement";
+if 3 > 2 then
+	print "3 > 2";
+endif
+print "the end";

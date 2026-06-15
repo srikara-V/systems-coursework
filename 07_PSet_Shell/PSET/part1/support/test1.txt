@@ -1,0 +1,15 @@
+cat hello.c
+nl hello.c
+ls -l
+pwd
+cd .
+pwd
+nl hello.c | wc -l
+cat hello.c | head -n2
+cat hello.c > output.txt
+cat hello.c && wc hello.c
+cat hello.c ; wc hello.c
+cat hello.c || wc hello.c
+wc < hello.c
+wc<hello.c|nl>newfile.txt;cat newfile.txt
+cd ..

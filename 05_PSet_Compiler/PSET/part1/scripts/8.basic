@@ -1,0 +1,12 @@
+print "enter a number game";
+label again;
+ let seven = 7;
+ let your_input = 0;
+ input your_input;
+ if your_input < seven then
+  print "your_input < seven";
+	goto again;
+ endif
+
+print "you win? I guess...";
+print "the end";
